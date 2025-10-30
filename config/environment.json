@@ -1,0 +1,25 @@
+{
+  "project": "affishop",
+  "version": "1.0.0",
+  "environment": {
+    "node": ">=18.0.0",
+    "next": "15.3.4",
+    "react": "19.0.0",
+    "strapi": "5.x",
+    "mode": "development",
+    "offline": true
+  },
+  "features": {
+    "chalk_logging": true,
+    "dotenv_support": true,
+    "multi_domain_support": true,
+    "strapi_draft_publish": true,
+    "revalidate_cache": true,
+    "domain_filtering": true
+  },
+  "paths": {
+    "frontend": "D:/webprojekte/affishop/frontend",
+    "backend": "D:/webprojekte/affishop/backend"
+  },
+  "lastChecked": "2025-10-19T00:00:00Z"
+}
